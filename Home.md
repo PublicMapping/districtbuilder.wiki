@@ -1,1 +1,1 @@
-Welcome to the districtbuilder wiki!
+Welcome to the DistrictBuilder wiki!
