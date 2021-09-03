@@ -1,5 +1,5 @@
 # Organizations
-Want to help build maps for an Organization in your community? Join an Organization below before you start mapping. Click on the URL below then select _Join Organization_ to start mapping.
+Want to help build maps for an Organization in your community? Join an Organization below before you start mapping. Click on the URL below then select _Join Organization_ to start mapping. Once you have joined an organization, you'll see an option to contribute that map to an Organization when you Create a Map.
 
 **Colorado**
 - [Public Mapping Project - Colorado](https://app.districtbuilder.org/o/pmp-co)
@@ -16,6 +16,9 @@ Want to help build maps for an Organization in your community? Join an Organizat
 
 **New York**
 - [Public Mapping Project - New York](https://app.districtbuilder.org/o/pmp-ny)
+
+**Oregon**
+- [Public Mapping Project - Oregon](https://app.districtbuilder.org/o/pmp-or)
 
 **Pennsylvania**
 - [Public Mapping Project - Pennsylvania](https://app.districtbuilder.org/o/pmp-pa)
