@@ -28,3 +28,6 @@ Want to help build maps for an Organization in your community? Join an Organizat
 
 **Oklahoma**
 - [Public Mapping Project - Oklahoma](https://app.districtbuilder.org/o/pmp-ok)
+
+**Texas**
+- [Public Mapping Project - Texas](https://app.districtbuilder.org/o/pmp-tx)
