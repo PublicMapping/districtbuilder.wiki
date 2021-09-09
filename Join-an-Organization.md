@@ -31,3 +31,6 @@ Want to help build maps for an Organization in your community? Join an Organizat
 
 **Texas**
 - [Public Mapping Project - Texas](https://app.districtbuilder.org/o/pmp-tx)
+
+**Virginia**
+- [Public Mapping Project - Virginia](https://app.districtbuilder.org/o/pmp-va)
