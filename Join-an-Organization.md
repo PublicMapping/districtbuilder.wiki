@@ -17,6 +17,9 @@ Want to help build maps for an Organization in your community? Join an Organizat
 **New York**
 - [Public Mapping Project - New York](https://app.districtbuilder.org/o/pmp-ny)
 
+**Ohio**
+- [Public Mapping Project - Ohio](https://app.districtbuilder.org/o/pmp-oh)
+
 **Oregon**
 - [Public Mapping Project - Oregon](https://app.districtbuilder.org/o/pmp-or)
 
