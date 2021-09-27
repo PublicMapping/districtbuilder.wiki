@@ -11,6 +11,9 @@ Want to help build maps for an Organization in your community? Join an Organizat
 - [Florida Student Redistricting Project](https://app.districtbuilder.org/o/fsrp)
 - [Public Mapping Project - Florida](https://app.districtbuilder.org/o/pmp-fl)
 
+**Georgia**
+- [Public Mapping Project - Georgia](https://app.districtbuilder.org/o/pmp-ga)
+
 **Maine**
 - [Public Mapping Project - Maine](https://app.districtbuilder.org/o/pmp-me)
 
