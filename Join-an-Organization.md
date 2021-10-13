@@ -1,11 +1,18 @@
 # Organizations
 Want to help build maps for an Organization in your community? Join an Organization below before you start mapping. Click on the URL below then select _Join Organization_ to start mapping. Once you have joined an Organization, you'll see an option to contribute that map to an Organization when you Create a Map.
 
+**California**
+- [Public Mapping Project - California](https://app.districtbuilder.org/o/pmp-ca)
+- [City of San Bernardino](https://app.districtbuilder.org/o/city-of-san-bernardino)
+
 **Colorado**
 - [Public Mapping Project - Colorado](https://app.districtbuilder.org/o/pmp-co)
 
 **Illinois**
 - [Public Mapping Project - Illinois](https://app.districtbuilder.org/o/pmp-il)
+
+**Indiana**
+- [Public Mapping Project - Indiana](https://app.districtbuilder.org/o/pmp-in)
 
 **Florida**
 - [Florida Student Redistricting Project](https://app.districtbuilder.org/o/fsrp)
@@ -22,6 +29,9 @@ Want to help build maps for an Organization in your community? Join an Organizat
 
 **New York**
 - [Public Mapping Project - New York](https://app.districtbuilder.org/o/pmp-ny)
+
+**North Carolina**
+- [Public Mapping Project - North Carolina](https://app.districtbuilder.org/o/pmp-nc)
 
 **Ohio**
 - [Public Mapping Project - Ohio](https://app.districtbuilder.org/o/pmp-oh)
@@ -40,3 +50,6 @@ Want to help build maps for an Organization in your community? Join an Organizat
 
 **Virginia**
 - [Public Mapping Project - Virginia](https://app.districtbuilder.org/o/pmp-va)
+
+**Wisconsin**
+- [Public Mapping Project - Wisconsin](https://app.districtbuilder.org/o/pmp-wi)
