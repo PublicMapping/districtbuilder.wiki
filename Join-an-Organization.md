@@ -52,4 +52,5 @@ Want to help build maps for an Organization in your community? Join an Organizat
 - [Public Mapping Project - Virginia](https://app.districtbuilder.org/o/pmp-va)
 
 **Wisconsin**
+- [Dane County Redistricting Commission](https://app.districtbuilder.org/o/dane_county)
 - [Public Mapping Project - Wisconsin](https://app.districtbuilder.org/o/pmp-wi)
