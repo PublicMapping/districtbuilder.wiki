@@ -1,6 +1,9 @@
 # Organizations
 Want to help build maps for an Organization in your community? Join an Organization below before you start mapping. Click on the URL below then select _Join Organization_ to start mapping. Once you have joined an Organization, you'll see an option to contribute that map to an Organization when you Create a Map.
 
+**Arizona**
+- [Public Mapping Project - Arizona](https://app.districtbuilder.org/o/pmp-az)
+
 **California**
 - [Public Mapping Project - California](https://app.districtbuilder.org/o/pmp-ca)
 - [City of San Bernardino](https://app.districtbuilder.org/o/city-of-san-bernardino)
