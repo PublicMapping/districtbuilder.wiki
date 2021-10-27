@@ -7,6 +7,8 @@ Want to help build maps for an Organization in your community? Join an Organizat
 **California**
 - [Public Mapping Project - California](https://app.districtbuilder.org/o/pmp-ca)
 - [City of San Bernardino](https://app.districtbuilder.org/o/city-of-san-bernardino)
+- [City of Alhambra](https://app.districtbuilder.org/o/city-of-alhambra)
+- [City of Menifee](https://app.districtbuilder.org/o/city-of-menifee)
 
 **Colorado**
 - [Public Mapping Project - Colorado](https://app.districtbuilder.org/o/pmp-co)
@@ -20,6 +22,7 @@ Want to help build maps for an Organization in your community? Join an Organizat
 **Florida**
 - [Florida Student Redistricting Project](https://app.districtbuilder.org/o/fsrp)
 - [Public Mapping Project - Florida](https://app.districtbuilder.org/o/pmp-fl)
+- [City of Gainesville](https://app.districtbuilder.org/o/city-of-gainesville)
 
 **Georgia**
 - [Public Mapping Project - Georgia](https://app.districtbuilder.org/o/pmp-ga)
@@ -47,6 +50,7 @@ Want to help build maps for an Organization in your community? Join an Organizat
 
 **Pennsylvania**
 - [Public Mapping Project - Pennsylvania](https://app.districtbuilder.org/o/pmp-pa)
+- [Legislative Reapportionment Commission - Adjusted Prisoner Population](https://app.districtbuilder.org/o/pa-lrc)
 
 **Oklahoma**
 - [Public Mapping Project - Oklahoma](https://app.districtbuilder.org/o/pmp-ok)
