@@ -9,6 +9,7 @@ Want to help build maps for an Organization in your community? Join an Organizat
 - [City of San Bernardino](https://app.districtbuilder.org/o/city-of-san-bernardino)
 - [City of Alhambra](https://app.districtbuilder.org/o/city-of-alhambra)
 - [City of Menifee](https://app.districtbuilder.org/o/city-of-menifee)
+- [City of Lake Forest](https://app.districtbuilder.org/o/city-of-lake-forest)
 
 **Colorado**
 - [Public Mapping Project - Colorado](https://app.districtbuilder.org/o/pmp-co)
@@ -51,6 +52,7 @@ Want to help build maps for an Organization in your community? Join an Organizat
 **Pennsylvania**
 - [Public Mapping Project - Pennsylvania](https://app.districtbuilder.org/o/pmp-pa)
 - [Legislative Reapportionment Commission - Adjusted Prisoner Population](https://app.districtbuilder.org/o/pa-lrc)
+- [Draw the Lines Philly](https://app.districtbuilder.org/o/dtl-philly)
 
 **Oklahoma**
 - [Public Mapping Project - Oklahoma](https://app.districtbuilder.org/o/pmp-ok)
