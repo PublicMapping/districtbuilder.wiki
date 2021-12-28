@@ -14,6 +14,7 @@ Want to help build maps for an Organization in your community? Join an Organizat
 - [Public Mapping Project - Arkansas](https://app.districtbuilder.org/o/pmp-ar)
 
 **California**
+- [AC Transit District Redistricting](https://app.districtbuilder.org/o/ACTransitRedistricting)
 - [Public Mapping Project - California](https://app.districtbuilder.org/o/pmp-ca)
 - [City of San Bernardino](https://app.districtbuilder.org/o/city-of-san-bernardino)
 - [City of Alhambra](https://app.districtbuilder.org/o/city-of-alhambra)
@@ -121,7 +122,7 @@ Want to help build maps for an Organization in your community? Join an Organizat
 **Pennsylvania**
 - [Public Mapping Project - Pennsylvania](https://app.districtbuilder.org/o/pmp-pa)
 - [Legislative Reapportionment Commission - Adjusted Prisoner Population](https://app.districtbuilder.org/o/pa-lrc)
-- [Draw the Lines Philly](https://app.districtbuilder.org/o/dtl-philly)
+- [Philadelphia Public Redistricting](https://app.districtbuilder.org/o/philly-public-redistricting)
 
 **Rhode Island**
 - [Public Mapping Project - Rhode Island](https://app.districtbuilder.org/o/pmp-ri)
