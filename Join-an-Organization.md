@@ -141,6 +141,7 @@ Want to help build maps for an Organization in your community? Join an Organizat
 
 **Utah**
 - [Public Mapping Project - Utah](https://app.districtbuilder.org/o/pmp-ut)
+- [Salt Lake City Redistricting](https://app.districtbuilder.org/o/slc-redistricting)
 
 **Vermont**
 - [Public Mapping Project - Vermont](https://app.districtbuilder.org/o/pmp-vt)
