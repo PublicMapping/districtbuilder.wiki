@@ -35,6 +35,8 @@ The creation of majority-minority districts is required by law for most places w
 
 ![Majority-minority viewer](https://miro.medium.com/max/700/0*QdrRZWt1rNEVh-aj)  
 
+Tip: If you have Voting Age Population (VAP) or Citizen Voting Age Population (CVAP) on your map, you can toggle to use one of those populations as the denominator for the majority-minority metric view. Click on the gear icon at the top of your map and select VAP or CVAP to switch the view. In some cases, it is required that a district have a majority-minority of VAP or CVAP population to be considered a legal majority-minority district.
+
 ## County splits
 The county split panel evaluates whether a county is split between two or more districts. Each county is listed on the left, indicating whether it is split. Generally, plans should respect county boundaries. However, that isn’t always possible when a county’s population is larger than the target district population.
 
