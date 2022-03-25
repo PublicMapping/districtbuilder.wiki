@@ -102,6 +102,7 @@ Want to help build maps for an Organization in your community? Join an Organizat
 - [Public Mapping Project - New Mexico](https://app.districtbuilder.org/o/pmp-nm)
 
 **New York**
+- [Chautauqua County Reapportionment Commission](https://app.districtbuilder.org/o/chautauqua-redistricting)
 - [Public Mapping Project - New York](https://app.districtbuilder.org/o/pmp-ny)
 
 **North Carolina**
